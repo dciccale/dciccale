@@ -40,7 +40,7 @@ One color palette for 34 dev tools.
 </tr>
 </table>
 
-- **[Turbotemplate](https://github.com/dciccale/turbotemplate)** — A Next.js and Convex starter with authentication and billing.
+- **[Turbotemplate](https://github.com/dciccale/turbotemplate)** — A Next.js monorepo starter built with Turborepo and Convex, with authentication and billing included.
 
 ### Convex components
 
