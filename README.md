@@ -1,6 +1,6 @@
 ![Denis Ciccale · Software engineer and founder of CLIPIN](assets/denis.svg)
 
-I build fitness apps and open-source tools. In PedalClass, I use FitData to keep riding cues and heart rate targets in sync.
+I build web and mobile apps for athletes, coaches and students. I turn the parts I reuse across projects into open-source tools for other developers.
 
 ## Products
 
