@@ -6,17 +6,17 @@ I build fitness apps and open-source tools. In PedalClass, I use FitData to keep
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://pedalclass.com/"><img src="assets/pedalclass.png" width="38" alt=""><br><strong>PedalClass</strong></a><br>
+<td width="300" valign="top">
+<a href="https://pedalclass.com/"><img src="assets/pedalclass.png" width="38" alt=""><br><strong>Pedal&#8203;Class</strong></a><br>
 Build indoor cycling classes set to music.
 </td>
-<td width="33%" valign="top">
+<td width="300" valign="top">
 <a href="https://www.clipin.fit/app"><img src="assets/clipin.png" width="38" alt=""><br><strong>CLIPIN</strong></a><br>
-Plan workouts with an AI coach.
+An AI coach for your fitness goals.
 </td>
-<td width="33%" valign="top">
+<td width="300" valign="top">
 <a href="https://www.estulio.com/"><img src="assets/estulio.png" width="38" alt=""><br><strong>Estulio</strong></a><br>
-Turn your PDFs into quizzes.
+Make quizzes from notes and PDFs.
 </td>
 </tr>
 </table>
@@ -25,17 +25,17 @@ Turn your PDFs into quizzes.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="300" valign="top">
 <a href="https://github.com/clipinfit/fitdata"><img src="assets/fitdata.png" width="38" alt=""><br><strong>FitData</strong></a><br>
 Open format and SDK for fitness data.
 </td>
-<td width="33%" valign="top">
+<td width="300" valign="top">
 <a href="https://github.com/dciccale/meetcortex"><img src="assets/meetcortex.svg" width="38" alt=""><br><strong>Meet&#8203;Cortex</strong></a><br>
-Local meeting transcripts on Mac.
+Turn calls into text on your Mac.
 </td>
-<td width="33%" valign="top">
+<td width="300" valign="top">
 <a href="https://github.com/nebruma"><img src="assets/nebruma.png" width="38" alt=""><br><strong>Nebruma</strong></a><br>
-One palette for 34 dev tools.
+One color palette for 34 dev tools.
 </td>
 </tr>
 </table>
