@@ -53,7 +53,7 @@ I maintain these across my account and [@clipinfit](https://github.com/clipinfit
 - **[Chat](https://github.com/clipinfit/convex-chat)** — Add direct messages, group chats and reactions.
 - **[Credits](https://github.com/clipinfit/convex-credits)** — Reserve and refund credits for background jobs.
 - **[Emails](https://github.com/clipinfit/convex-emails)** — Queue transactional email for Resend or Plunk.
-- **[Plunk](https://github.com/clipinfit/convex-plunk)** — Schedule email and track delivery with Plunk.
+- **[Plunk](https://github.com/clipinfit/convex-plunk)** — Send email, manage contacts and subscriptions, and trigger Plunk workflows.
 
 ---
 
