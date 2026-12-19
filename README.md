@@ -1,6 +1,6 @@
 ![Denis Ciccale · Software engineer and founder of CLIPIN](assets/denis.svg)
 
-I build web and mobile apps for athletes, coaches and students. I turn the parts I reuse across projects into open-source tools for other developers.
+I’m a software engineer, entrepreneur and open-source contributor. I like taking an idea from the first prototype to launch and sharing the tools I build along the way.
 
 ## Products
 
