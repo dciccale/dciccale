@@ -1,39 +1,71 @@
-# Hi, I’m Denis Ciccale
+![Denis Ciccale · Software engineer and founder of CLIPIN](assets/denis.svg)
 
-I’m a software engineer and founder of [CLIPIN](https://www.clipin.fit/). I build fitness apps and open-source tools for developers.
+I build fitness apps and open-source tools. In PedalClass, I use FitData to keep riding cues and heart rate targets in sync.
 
-## What I’m building
+## Products
 
-- **[PedalClass](https://pedalclass.com/)** — Design indoor cycling classes with music, workout charts and cues that tell riders when to sprint, climb or recover.
-- **[CLIPIN](https://www.clipin.fit/app)** — Plan workouts, track recovery and get training advice from an AI coach.
-- **[Estulio](https://www.estulio.com/)** — Turn study notes and PDFs into quizzes and flashcards. The AI tutor cites the pages it uses.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pedalclass.com/"><img src="assets/pedalclass.png" width="38" alt=""><br><strong>PedalClass</strong></a><br>
+Build indoor cycling classes set to music.
+</td>
+<td width="33%" valign="top">
+<a href="https://www.clipin.fit/app"><img src="assets/clipin.png" width="38" alt=""><br><strong>CLIPIN</strong></a><br>
+Plan workouts with an AI coach.
+</td>
+<td width="33%" valign="top">
+<a href="https://www.estulio.com/"><img src="assets/estulio.png" width="38" alt=""><br><strong>Estulio</strong></a><br>
+Turn your PDFs into quizzes.
+</td>
+</tr>
+</table>
 
 ## Open source
 
-**[FitData](https://fitdata.dev/)** is an open format for health, fitness and nutrition data. In PedalClass, I use its [TypeScript SDK](https://github.com/clipinfit/fitdata) to put intervals, heart rate targets and riding cues on the same timeline.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/clipinfit/fitdata"><img src="assets/fitdata.png" width="38" alt=""><br><strong>FitData</strong></a><br>
+Open format and SDK for fitness data.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/dciccale/meetcortex"><img src="assets/meetcortex.svg" width="38" alt=""><br><strong>Meet&#8203;Cortex</strong></a><br>
+Local meeting transcripts on Mac.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/nebruma"><img src="assets/nebruma.png" width="38" alt=""><br><strong>Nebruma</strong></a><br>
+One palette for 34 dev tools.
+</td>
+</tr>
+</table>
 
-- **[MeetCortex](https://github.com/dciccale/meetcortex)** — Transcribe meetings locally on macOS with Whisper and optionally generate notes with Codex.
-- **[Nebruma](https://nebruma.com/)** — A color scheme that grew out of my Vim theme. [Dark and light themes](https://github.com/nebruma) are available for 34 tools.
-- **[Turbotemplate](https://github.com/dciccale/turbotemplate)** — A Next.js and Convex starter with a website, dashboard, authentication and billing.
+- **[Turbotemplate](https://github.com/dciccale/turbotemplate)** — A Next.js and Convex starter with authentication and billing.
 
-## Convex components
+### Convex components
 
-I maintain Convex Eve here and seven open-source components at [@clipinfit](https://github.com/clipinfit).
+I maintain these across my account and [@clipinfit](https://github.com/clipinfit).
 
-- **Health** · Use [Wearables](https://github.com/clipinfit/convex-wearables) to sync workouts, sleep and heart rate data from Garmin, Oura and WHOOP.
-- **AI agents** · [Convex Eve](https://github.com/dciccale/convex-eve) saves agent conversations and keeps React views in sync. It’s in early alpha.
-- **Collaboration** · Manage workspaces with [Teams](https://github.com/clipinfit/convex-teams), invite members with [Invite](https://github.com/clipinfit/convex-invite) and add group messaging with [Chat](https://github.com/clipinfit/convex-chat).
-- **Usage** · Use [Credits](https://github.com/clipinfit/convex-credits) to reserve or refund credits for background jobs. **Entitlements** (private prototype) tracks usage and enforces quotas.
-- **Email** · Queue messages for Resend or Plunk with [Emails](https://github.com/clipinfit/convex-emails), or use [Plunk](https://github.com/clipinfit/convex-plunk) for scheduling and delivery tracking.
+- **[Convex Eve](https://github.com/dciccale/convex-eve)** — Store conversations and sync agent responses with React.
+- **[Wearables](https://github.com/clipinfit/convex-wearables)** — Sync workouts, sleep and heart rate across devices.
+- **[Teams](https://github.com/clipinfit/convex-teams)** — Manage workspaces, members and roles.
+- **[Invite](https://github.com/clipinfit/convex-invite)** — Create and redeem single-use invitations.
+- **[Chat](https://github.com/clipinfit/convex-chat)** — Add direct messages, group chats and reactions.
+- **[Credits](https://github.com/clipinfit/convex-credits)** — Reserve and refund credits for background jobs.
+- **[Emails](https://github.com/clipinfit/convex-emails)** — Queue transactional email for Resend or Plunk.
+- **[Plunk](https://github.com/clipinfit/convex-plunk)** — Schedule email and track delivery with Plunk.
+
+---
 
 <details>
-<summary>More projects</summary>
+<summary><strong>More projects</strong></summary>
 
-- [GDON](https://www.gdon.ai/) — Compare prices while shopping online.
-- [Embota](https://github.com/dciccale/embota) — Create an illustrated children’s story from a prompt.
-- [FeedTwin](https://www.feedtwin.com/) — Plan and create Instagram posts.
-- [Inferpipe](https://github.com/dciccale/inferpipe) — Turn visual AI workflows into API endpoints.
-- [CLIPIN Pre-Workout Gel](https://www.preworkoutgel.com/en) — A sports supplement for high-intensity workouts.
+- **Entitlements** · Private Convex prototype for tracking usage and enforcing quotas.
+- **[GDON](https://www.gdon.ai/)** — Compare prices while shopping online.
+- **[Embota](https://github.com/dciccale/embota)** — Create an illustrated children’s story from a prompt.
+- **[FeedTwin](https://www.feedtwin.com/)** — Plan and create Instagram posts.
+- **[Inferpipe](https://github.com/dciccale/inferpipe)** — Turn visual AI workflows into API endpoints.
+- **[CLIPIN Pre-Workout Gel](https://www.preworkoutgel.com/en)** — A supplement for high-intensity workouts.
 
 </details>
 
