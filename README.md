@@ -16,7 +16,7 @@ An AI coach for your fitness goals.
 </td>
 <td width="300" valign="top">
 <a href="https://www.estulio.com/"><img src="assets/estulio.png" width="38" alt=""><br><strong>Estulio</strong></a><br>
-Make quizzes from notes and PDFs.
+Turn your notes into a personal AI tutor.
 </td>
 </tr>
 </table>
