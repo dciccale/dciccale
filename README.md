@@ -12,7 +12,7 @@ Build indoor cycling classes set to music.
 </td>
 <td width="300" valign="top">
 <a href="https://www.clipin.fit/app"><img src="assets/clipin.png" width="38" alt=""><br><strong>CLIPIN</strong></a><br>
-An AI coach for your fitness goals.
+The all-in-one longevity app with AI coaching.
 </td>
 <td width="300" valign="top">
 <a href="https://www.estulio.com/"><img src="assets/estulio.png" width="38" alt=""><br><strong>Estulio</strong></a><br>
